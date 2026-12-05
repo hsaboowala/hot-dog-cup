@@ -3,7 +3,7 @@
   "team": "Philadelphia 76ers",
   "conference": "East",
   "wins": 18,
-  "losses": 5
+  "losses": 6
  },
  {
   "team": "Miami Heat",
@@ -18,15 +18,15 @@
   "losses": 7
  },
  {
-  "team": "Boston Celtics",
+  "team": "Atlanta Hawks",
   "conference": "East",
   "wins": 14,
   "losses": 8
  },
  {
-  "team": "Atlanta Hawks",
+  "team": "Boston Celtics",
   "conference": "East",
-  "wins": 13,
+  "wins": 14,
   "losses": 8
  },
  {
@@ -92,7 +92,7 @@
  {
   "team": "San Antonio Spurs",
   "conference": "West",
-  "wins": 18,
+  "wins": 19,
   "losses": 5
  },
  {
@@ -129,7 +129,7 @@
   "team": "Dallas Mavericks",
   "conference": "West",
   "wins": 12,
-  "losses": 9
+  "losses": 10
  },
  {
   "team": "Denver Nuggets",
