@@ -6,13 +6,13 @@
   "losses": 6
  },
  {
-  "team": "Miami Heat",
+  "team": "Boston Celtics",
   "conference": "East",
-  "wins": 14,
-  "losses": 7
+  "wins": 15,
+  "losses": 8
  },
  {
-  "team": "Detroit Pistons",
+  "team": "Miami Heat",
   "conference": "East",
   "wins": 14,
   "losses": 7
@@ -24,7 +24,7 @@
   "losses": 8
  },
  {
-  "team": "Boston Celtics",
+  "team": "Detroit Pistons",
   "conference": "East",
   "wins": 14,
   "losses": 8
@@ -114,13 +114,13 @@
   "losses": 6
  },
  {
-  "team": "Portland Trail Blazers",
+  "team": "Memphis Grizzlies",
   "conference": "West",
-  "wins": 15,
-  "losses": 7
+  "wins": 16,
+  "losses": 8
  },
  {
-  "team": "Memphis Grizzlies",
+  "team": "Portland Trail Blazers",
   "conference": "West",
   "wins": 15,
   "losses": 8
