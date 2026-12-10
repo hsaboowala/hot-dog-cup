@@ -8,7 +8,7 @@
  {
   "team": "Boston Celtics",
   "conference": "East",
-  "wins": 15,
+  "wins": 16,
   "losses": 8
  },
  {
@@ -27,7 +27,7 @@
   "team": "Atlanta Hawks",
   "conference": "East",
   "wins": 14,
-  "losses": 8
+  "losses": 9
  },
  {
   "team": "New York Knicks",
@@ -92,7 +92,7 @@
  {
   "team": "San Antonio Spurs",
   "conference": "West",
-  "wins": 19,
+  "wins": 20,
   "losses": 5
  },
  {
@@ -117,7 +117,7 @@
   "team": "Memphis Grizzlies",
   "conference": "West",
   "wins": 16,
-  "losses": 8
+  "losses": 9
  },
  {
   "team": "Portland Trail Blazers",
