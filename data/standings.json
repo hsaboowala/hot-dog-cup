@@ -48,12 +48,6 @@
   "losses": 15
  },
  {
-  "team": "Cleveland Cavaliers",
-  "conference": "East",
-  "wins": 10,
-  "losses": 15
- },
- {
   "team": "Chicago Bulls",
   "conference": "East",
   "wins": 10,
@@ -64,6 +58,12 @@
   "conference": "East",
   "wins": 10,
   "losses": 15
+ },
+ {
+  "team": "Cleveland Cavaliers",
+  "conference": "East",
+  "wins": 10,
+  "losses": 16
  },
  {
   "team": "Brooklyn Nets",
@@ -92,7 +92,7 @@
  {
   "team": "San Antonio Spurs",
   "conference": "West",
-  "wins": 21,
+  "wins": 22,
   "losses": 5
  },
  {
@@ -123,10 +123,16 @@
   "team": "Portland Trail Blazers",
   "conference": "West",
   "wins": 15,
-  "losses": 10
+  "losses": 11
  },
  {
   "team": "Dallas Mavericks",
+  "conference": "West",
+  "wins": 14,
+  "losses": 10
+ },
+ {
+  "team": "Denver Nuggets",
   "conference": "West",
   "wins": 14,
   "losses": 10
@@ -136,12 +142,6 @@
   "conference": "West",
   "wins": 14,
   "losses": 11
- },
- {
-  "team": "Denver Nuggets",
-  "conference": "West",
-  "wins": 13,
-  "losses": 10
  },
  {
   "team": "Oklahoma City Thunder",
