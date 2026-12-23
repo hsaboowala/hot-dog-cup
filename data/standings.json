@@ -26,7 +26,7 @@
  {
   "team": "Detroit Pistons",
   "conference": "East",
-  "wins": 16,
+  "wins": 17,
   "losses": 12
  },
  {
@@ -51,7 +51,7 @@
   "team": "Toronto Raptors",
   "conference": "East",
   "wins": 12,
-  "losses": 16
+  "losses": 17
  },
  {
   "team": "Chicago Bulls",
@@ -72,16 +72,16 @@
   "losses": 18
  },
  {
+  "team": "Washington Wizards",
+  "conference": "East",
+  "wins": 11,
+  "losses": 19
+ },
+ {
   "team": "Charlotte Hornets",
   "conference": "East",
   "wins": 10,
   "losses": 18
- },
- {
-  "team": "Washington Wizards",
-  "conference": "East",
-  "wins": 10,
-  "losses": 19
  },
  {
   "team": "Milwaukee Bucks",
@@ -120,16 +120,16 @@
   "losses": 11
  },
  {
+  "team": "Dallas Mavericks",
+  "conference": "West",
+  "wins": 17,
+  "losses": 11
+ },
+ {
   "team": "Portland Trail Blazers",
   "conference": "West",
   "wins": 17,
   "losses": 12
- },
- {
-  "team": "Dallas Mavericks",
-  "conference": "West",
-  "wins": 16,
-  "losses": 11
  },
  {
   "team": "Denver Nuggets",
@@ -141,13 +141,13 @@
   "team": "Oklahoma City Thunder",
   "conference": "West",
   "wins": 15,
-  "losses": 13
+  "losses": 14
  },
  {
   "team": "Golden State Warriors",
   "conference": "West",
   "wins": 15,
-  "losses": 13
+  "losses": 14
  },
  {
   "team": "Phoenix Suns",
