@@ -2,7 +2,7 @@
  {
   "team": "Boston Celtics",
   "conference": "East",
-  "wins": 23,
+  "wins": 24,
   "losses": 8
  },
  {
@@ -45,7 +45,7 @@
   "team": "Cleveland Cavaliers",
   "conference": "East",
   "wins": 15,
-  "losses": 17
+  "losses": 18
  },
  {
   "team": "Indiana Pacers",
@@ -68,7 +68,7 @@
  {
   "team": "Toronto Raptors",
   "conference": "East",
-  "wins": 12,
+  "wins": 13,
   "losses": 19
  },
  {
@@ -108,15 +108,15 @@
   "losses": 9
  },
  {
-  "team": "Memphis Grizzlies",
+  "team": "Minnesota Timberwolves",
   "conference": "West",
   "wins": 22,
   "losses": 12
  },
  {
-  "team": "Minnesota Timberwolves",
+  "team": "Memphis Grizzlies",
   "conference": "West",
-  "wins": 21,
+  "wins": 22,
   "losses": 12
  },
  {
@@ -129,7 +129,7 @@
   "team": "Denver Nuggets",
   "conference": "West",
   "wins": 18,
-  "losses": 12
+  "losses": 13
  },
  {
   "team": "Oklahoma City Thunder",
@@ -144,16 +144,16 @@
   "losses": 15
  },
  {
-  "team": "Golden State Warriors",
+  "team": "Phoenix Suns",
   "conference": "West",
   "wins": 16,
   "losses": 16
  },
  {
-  "team": "Phoenix Suns",
+  "team": "Golden State Warriors",
   "conference": "West",
-  "wins": 15,
-  "losses": 16
+  "wins": 16,
+  "losses": 17
  },
  {
   "team": "Utah Jazz",
@@ -165,7 +165,7 @@
   "team": "New Orleans Pelicans",
   "conference": "West",
   "wins": 8,
-  "losses": 25
+  "losses": 26
  },
  {
   "team": "Los Angeles Clippers",
